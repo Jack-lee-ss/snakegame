@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1 class="game-title">贪吃蛇</h1>
+            <div class="score-panel">
+                <div class="score-item">
+                    <span class="label">当前分数</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">最高分</span>
+                    <span class="value" id="highScore">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <div class="game-area">
+                <canvas id="gameCanvas"></canvas>
+                <div class="game-overlay" id="gameOverlay">
+                    <div class="overlay-content">
+                        <div id="overlayText">准备开始</div>
+                        <button id="startBtn" class="btn btn-primary">开始游戏</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="control-panel">
+                <div class="difficulty-section">
+                    <span class="section-title">难度选择</span>
+                    <div class="difficulty-buttons">
+                        <button class="diff-btn active" data-level="easy">初级</button>
+                        <button class="diff-btn" data-level="medium">中级</button>
+                        <button class="diff-btn" data-level="hard">高级</button>
+                    </div>
+                </div>
+
+                <div class="controls-section">
+                    <span class="section-title">游戏控制</span>
+                    <div class="control-buttons">
+                        <button id="pauseBtn" class="btn btn-secondary" disabled>暂停</button>
+                        <button id="resumeBtn" class="btn btn-secondary" disabled>继续</button>
+                        <button id="restartBtn" class="btn btn-danger">重新开始</button>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <span class="section-title">操作说明</span>
+                    <ul class="info-list">
+                        <li>↑ ↓ ← → 控制方向</li>
+                        <li>空格键 暂停/继续</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer class="game-footer">
+            <p>使用方向键控制蛇的移动方向，吃到食物获得分数！</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

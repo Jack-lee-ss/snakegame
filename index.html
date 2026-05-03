@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>贪吃蛇游戏</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -31,9 +31,24 @@
                         <button id="startBtn" class="btn btn-primary">开始游戏</button>
                     </div>
                 </div>
+                <div class="mobile-dpad" id="mobileDpad">
+                    <div class="dpad-up" data-dir="up">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-8 8h5v8h6v-8h5z"/></svg>
+                    </div>
+                    <div class="dpad-left" data-dir="left">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 12l8-8v5h8v6h-8v5z"/></svg>
+                    </div>
+                    <div class="dpad-center"></div>
+                    <div class="dpad-right" data-dir="right">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 12l-8 8v-5h-8v-6h8v-5z"/></svg>
+                    </div>
+                    <div class="dpad-down" data-dir="down">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20l8-8h-5v-8h-6v8h-5z"/></svg>
+                    </div>
+                </div>
             </div>
 
-            <div class="control-panel">
+            <div class="control-panel desktop-controls">
                 <div class="difficulty-section">
                     <span class="section-title">难度选择</span>
                     <div class="difficulty-buttons">
@@ -62,7 +77,7 @@
             </div>
         </main>
 
-        <footer class="game-footer">
+        <footer class="game-footer desktop-footer">
             <p>使用方向键控制蛇的移动方向，吃到食物获得分数！</p>
         </footer>
     </div>
